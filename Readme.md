@@ -1,4 +1,4 @@
-# 🤖 AI Chatbot with LangGraph & Streamlit
+# 🤖 AI Assistant with LangGraph & Streamlit
 
 A modern, conversational AI chatbot built with LangGraph, Streamlit, and Ollama. Features persistent conversation history, multi-threaded chat management, and a beautiful gradient UI.
 
